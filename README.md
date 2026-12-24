@@ -3,12 +3,10 @@
 Ứng dụng Spring Boot cung cấp giao diện chat khách hàng và ShopBot tra cứu catalog sản phẩm mẫu. WebSocket thuần truyền tin nhắn realtime; không cần thư viện JavaScript từ CDN.
 
 ## Thông tin sinh viên
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- MSSV: **[Điền mã số sinh viên]**
+- Họ và tên: **Nguyễn Thanh Tâm**
+- MSSV: **24133052**
 - Môn học: Lập trình Web
 - Bài tập: 11 — WebSocket và Spring Boot
-
-Hãy cập nhật họ tên và MSSV trong `src/main/resources/static/index.html` trước khi nộp.
 
 ## Yêu cầu
 - JDK 17 trở lên
